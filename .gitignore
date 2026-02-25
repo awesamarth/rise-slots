@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+certificates
+
+# foundry dependencies
+foundry-app/lib/
+foundry-app/cache/
+foundry-app/out/
+foundry-app/broadcast/
